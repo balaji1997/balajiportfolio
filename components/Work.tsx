@@ -2,20 +2,20 @@ export default function Work() {
   return (
     <div
       id="worksection"
-      className="w-full pb-[-2.5rem] px-[10rem] mt-[-10rem] gap-10 md:gap-[2.5rem] flex flex-col justify-between items-center"
+      className="w-full pb-[-2.5rem] px-[10rem] mt-[-10rem] gap-10 md:gap-[2.5rem] md:flex flex-col justify-between items-center"
     >
-      <div className="w-full flex justify-center text-3xl p-4 rounded-md shadow my-10">
+      <div className="w-full md:flex justify-center text-3xl p-4 rounded-md shadow my-10">
         <span className="border-b-4 border-teal-400">Work</span>
       </div>
       <div className="grid md:grid-cols-2 gap-4 ml-[17.5%]">
-        <div className="flex flex-col space-y-12">
+        <div className="md:flex flex-col space-y-12">
           {/* Flip card for Project-1 Insurance domain*/}
           <div className="md:flex ml-[-40%] space-x-1">
             <div className="group h-76 w-60 [perspective:1000px]">
               <div className="relative h-full w-full rounded-xl shadow-xl transition-all duration-500 [transform-style:preserve-3d] group-hover:[transform:rotateY(180deg)]">
                 {/* Front Side */}
 
-                <div className="flex justify-center h-full rounded-xl object-cover shadow-xl shadow-black/40 bg-gray-800 text-center text-white">
+                <div className="md:flex justify-center h-full rounded-xl object-cover shadow-xl shadow-black/40 bg-gray-800 text-center text-white">
                   <img
                     className="h-full w-full rounded-xl object-cover shadow-xl shadow-black/40"
                     src="/assets/Insurance.jpg"
@@ -25,7 +25,7 @@ export default function Work() {
 
                 {/* Back Side */}
                 <div className="absolute inset-0 h-full w-full rounded-xl bg-black/80 px-12 text-center text-slate-200 [transform:rotateY(180deg)] [backface-visibility:hidden]">
-                  <div className="flex min-h-full flex-col items-center justify-center">
+                  <div className="md:flex min-h-full flex-col items-center justify-center">
                     <p className="text-2xl font-bold text-teal-400">
                       Tech Stack
                     </p>
@@ -45,7 +45,7 @@ export default function Work() {
               <div className="relative h-full  rounded-xl shadow-xl transition-all duration-500 [transform-style:preserve-3d] group-hover:[transform:rotateY(180deg)]">
                 {/* Front Side */}
                 <div className="absolute inset-0">
-                  <div className="flex flex-col justify-center h-full rounded-xl object-cover shadow-xl shadow-black/40 bg-gray-800 text-center text-white">
+                  <div className="md:flex flex-col justify-center h-full rounded-xl object-cover shadow-xl shadow-black/40 bg-gray-800 text-center text-white">
                     <h1 className="text-3xl font-bold bg-teal-800">
                       Project-1: Insurance Domain
                     </h1>
@@ -54,7 +54,7 @@ export default function Work() {
 
                 {/* Back Side */}
                 <div className="absolute inset-0 h-full w-full rounded-xl bg-black/80 px-12 text-center text-slate-200 [transform:rotateY(180deg)] [backface-visibility:hidden]">
-                  <div className="flex min-h-full flex-col items-center justify-center">
+                  <div className="md:flex min-h-full flex-col items-center justify-center">
                     <p className="text-lg font-bold text-teal-400">
                     As an Associate System Engineer,
                     </p>
@@ -77,7 +77,7 @@ export default function Work() {
               <div className="relative h-full w-full rounded-xl shadow-xl transition-all duration-500 [transform-style:preserve-3d] group-hover:[transform:rotateY(180deg)]">
                 {/* Front Side */}
 
-                <div className="flex justify-center h-full rounded-xl object-cover shadow-xl shadow-black/40 bg-gray-800 text-center text-white">
+                <div className="md:flex justify-center h-full rounded-xl object-cover shadow-xl shadow-black/40 bg-gray-800 text-center text-white">
                   <img
                     className="h-full w-full rounded-xl object-cover shadow-xl shadow-black/40"
                     src="/assets/Vehicle_Tracking_System.jpg"
@@ -87,7 +87,7 @@ export default function Work() {
 
                 {/* Back Side */}
                 <div className="absolute inset-0 h-full w-full rounded-xl bg-black/80 px-12 text-center text-slate-200 [transform:rotateY(180deg)] [backface-visibility:hidden]">
-                  <div className="flex min-h-full flex-col items-center justify-center">
+                  <div className="md:flex min-h-full flex-col items-center justify-center">
                     <p className="text-2xl font-bold text-teal-400">
                       Tech Stack
                     </p>
@@ -107,7 +107,7 @@ export default function Work() {
               <div className="relative h-full w-full rounded-xl shadow-xl transition-all duration-500 [transform-style:preserve-3d] group-hover:[transform:rotateY(180deg)]">
                 {/* Front Side */}
                 <div className="absolute inset-0">
-                  <div className="flex flex-col justify-center h-full rounded-xl object-cover shadow-xl shadow-black/40 bg-gray-800 text-center text-white">
+                  <div className="md:flex flex-col justify-center h-full rounded-xl object-cover shadow-xl shadow-black/40 bg-gray-800 text-center text-white">
                     <h1 className="text-3xl font-bold bg-teal-800">
                       Advanced Vehicle Tracking System
                     </h1>
@@ -116,7 +116,7 @@ export default function Work() {
 
                 {/* Back Side */}
                 <div className="absolute inset-0 h-full w-full rounded-xl bg-black/80 px-12 text-center text-slate-200 [transform:rotateY(180deg)] [backface-visibility:hidden]">
-                  <div className="flex min-h-full flex-col items-center justify-center">
+                  <div className="md:flex min-h-full flex-col items-center justify-center">
                     <p className="text-lg font-bold text-teal-400">
                       An advanced vehicle tracking system
                     </p>
@@ -138,13 +138,13 @@ export default function Work() {
           </div>
         </div>
         {/* Flip card for Project-2 */}
-        <div className="flex flex-col space-y-12 ml-20">
+        <div className="md:flex flex-col space-y-12 ml-20">
           <div className="md:flex ml-[-40%] space-x-1">
             <div className="group h-76 w-60 [perspective:1000px]">
               <div className="relative h-full w-full rounded-xl shadow-xl transition-all duration-500 [transform-style:preserve-3d] group-hover:[transform:rotateY(180deg)]">
                 {/* Front Side */}
 
-                <div className="flex justify-center h-full rounded-xl object-cover shadow-xl shadow-black/40 bg-gray-800 text-center text-white">
+                <div className="md:flex justify-center h-full rounded-xl object-cover shadow-xl shadow-black/40 bg-gray-800 text-center text-white">
                   <img
                     className="h-full w-full rounded-xl object-cover shadow-xl shadow-black/40"
                     src="/assets/Telecom.jpg"
@@ -154,7 +154,7 @@ export default function Work() {
 
                 {/* Back Side */}
                 <div className="absolute inset-0 h-full w-full rounded-xl bg-black/80 px-12 text-center text-slate-200 [transform:rotateY(180deg)] [backface-visibility:hidden]">
-                  <div className="flex min-h-full flex-col items-center justify-center">
+                  <div className="md:flex min-h-full flex-col items-center justify-center">
                     <p className="text-2xl font-bold text-teal-400">
                       Tech Stack
                     </p>
@@ -175,7 +175,7 @@ export default function Work() {
               <div className="relative h-full  rounded-xl shadow-xl transition-all duration-500 [transform-style:preserve-3d] group-hover:[transform:rotateY(180deg)]">
                 {/* Front Side */}
                 <div className="absolute inset-0">
-                  <div className="flex flex-col justify-center h-full rounded-xl object-cover shadow-xl shadow-black/40 bg-gray-800 text-center text-white">
+                  <div className="md:flex flex-col justify-center h-full rounded-xl object-cover shadow-xl shadow-black/40 bg-gray-800 text-center text-white">
                     <h1 className="text-3xl font-bold bg-teal-800">
                       Project-2: Telecom Domain
                     </h1>
@@ -183,7 +183,7 @@ export default function Work() {
                 </div>
 
                 {/* Back Side */}
-                <div className="flex min-h-full flex-col absolute inset-0 h-full w-full rounded-xl bg-black/80 px-12 text-center text-slate-200 [transform:rotateY(180deg)] [backface-visibility:hidden]">
+                <div className="md:flex min-h-full flex-col absolute inset-0 h-full w-full rounded-xl bg-black/80 px-12 text-center text-slate-200 [transform:rotateY(180deg)] [backface-visibility:hidden]">
                   <div className="">
                     <p className="text-lg font-bold text-teal-400">
                       In my role as a System Engineer
@@ -206,7 +206,7 @@ export default function Work() {
               <div className="relative h-full w-full rounded-xl shadow-xl transition-all duration-500 [transform-style:preserve-3d] group-hover:[transform:rotateY(180deg)]">
                 {/* Front Side */}
 
-                <div className="flex justify-center h-full rounded-xl object-cover shadow-xl shadow-black/40 bg-gray-800 text-center text-white">
+                <div className="md:flex justify-center h-full rounded-xl object-cover shadow-xl shadow-black/40 bg-gray-800 text-center text-white">
                   <img
                     className="h-full w-full rounded-xl object-cover shadow-xl shadow-black/40"
                     src="/assets/Mold.jpg"
@@ -216,7 +216,7 @@ export default function Work() {
 
                 {/* Back Side */}
                 <div className="absolute inset-0 h-full w-full rounded-xl bg-black/80 px-12 text-center text-slate-200 [transform:rotateY(180deg)] [backface-visibility:hidden]">
-                  <div className="flex min-h-full flex-col items-center justify-center">
+                  <div className="md:flex min-h-full flex-col items-center justify-center">
                     <p className="text-2xl font-bold text-teal-400">
                       Tech Stack
                     </p>
@@ -237,7 +237,7 @@ export default function Work() {
               <div className="relative h-full  rounded-xl shadow-xl transition-all duration-500 [transform-style:preserve-3d] group-hover:[transform:rotateY(180deg)]">
                 {/* Front Side */}
                 <div className="absolute inset-0">
-                  <div className="flex flex-col justify-center h-full rounded-xl object-cover shadow-xl shadow-black/40 bg-gray-800 text-center text-white">
+                  <div className="md:flex flex-col justify-center h-full rounded-xl object-cover shadow-xl shadow-black/40 bg-gray-800 text-center text-white">
                     <h1 className="text-3xl font-bold bg-teal-800">
                       An IoT-based mold risk monitoring & Alerting system
                     </h1>
@@ -246,7 +246,7 @@ export default function Work() {
 
                 {/* Back Side */}
                 <div className="absolute inset-0 h-full w-full rounded-xl bg-black/80 px-12 text-center text-slate-200 [transform:rotateY(180deg)] [backface-visibility:hidden]">
-                  <div className="flex min-h-full flex-col items-center justify-center">
+                  <div className="md:flex min-h-full flex-col items-center justify-center">
                     <p className="text-lg font-bold text-teal-400">
                       An IoT-based mold risk monitoring system
                     </p>

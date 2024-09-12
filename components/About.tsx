@@ -4,62 +4,62 @@ export default function About() {
   return (
     <div
       id="aboutsection"
-      className="md:mb-[10rem] px-10 md:px-[10rem] pb-10 w-full flex flex-col justify-between items-start"
+      className="md:mb-[10rem] px-10 md:px-[10rem] pb-10 w-full md:flex flex-col justify-between items-start"
     >
-      <div className="w-full flex justify-center border-3 text-3xl p-4 rounded-md shadow my-10">
+      <div className="w-full md:flex justify-center border-3 text-3xl p-4 rounded-md shadow my-10">
         <span className="border-b-4 border-teal-400">About</span>
       </div>
 
-      <div className="flex items-start">
-        <div className="w-full md:w-[50%] flex flex-col py-3">
+      <div className="md:flex items-start">
+        <div className="w-full md:w-[50%] md:flex flex-col py-3">
           <div className="pt-8 md:pt-0 pb-7 w-full text-3xl">
             <span className="border-b-4 border-teal-400">Skill-Set</span>
           </div>
           <div className="grid md:grid-cols-2 gap-4">
-            <div className="flex flex-col space-y-2">
-              <div className="flex flex-col items-center justify-center bg-gray-700 hover:bg-gray-600 rounded-lg shadow-lg w-[60%] p-4 my-0.5">
+            <div className="md:flex flex-col space-y-2">
+              <div className="md:flex flex-col items-center justify-center bg-gray-700 hover:bg-gray-600 rounded-lg shadow-lg w-[60%] p-4 my-0.5">
                 <p className="text-white text-center">Docker, K8S</p>
               </div>
-              <div className="flex flex-col items-center justify-center bg-gray-700 hover:bg-gray-600 rounded-lg shadow-lg w-[60%] p-4 my-0.5">
+              <div className="md:flex flex-col items-center justify-center bg-gray-700 hover:bg-gray-600 rounded-lg shadow-lg w-[60%] p-4 my-0.5">
                 <p className="text-white text-center">Jenkins, Ansible</p>
               </div>
-              <div className="flex flex-col items-center justify-center bg-gray-700 hover:bg-gray-600 rounded-lg shadow-lg w-[60%] p-4 my-0.5">
+              <div className="md:flex flex-col items-center justify-center bg-gray-700 hover:bg-gray-600 rounded-lg shadow-lg w-[60%] p-4 my-0.5">
                 <p className="text-white text-center">Bash, Linux</p>
               </div>
-              <div className="flex flex-col items-center justify-center bg-gray-700 hover:bg-gray-600 rounded-lg shadow-lg w-[60%] p-4 my-0.5">
+              <div className="md:flex flex-col items-center justify-center bg-gray-700 hover:bg-gray-600 rounded-lg shadow-lg w-[60%] p-4 my-0.5">
                 <p className="text-white text-center">AWS</p>
               </div>
-              <div className="flex flex-col items-center justify-center bg-gray-700 hover:bg-gray-600 rounded-lg shadow-lg w-[60%] p-4 my-0.5">
+              <div className="md:flex flex-col items-center justify-center bg-gray-700 hover:bg-gray-600 rounded-lg shadow-lg w-[60%] p-4 my-0.5">
                 <p className="text-white text-center">
                   JIRA, Git, Bitbucket, Maven
                 </p>
               </div>
             </div>
-            <div className="flex flex-col space-y-2">
-              <div className="flex flex-col items-center justify-center bg-gray-700 hover:bg-gray-600 rounded-lg shadow-lg w-[60%] p-4 my-0.5">
+            <div className="md:flex flex-col space-y-2">
+              <div className="md:flex flex-col items-center justify-center bg-gray-700 hover:bg-gray-600 rounded-lg shadow-lg w-[60%] p-4 my-0.5">
                 <p className="text-white text-center">SonarQube</p>
               </div>
-              <div className="flex flex-col items-center justify-center bg-gray-700 hover:bg-gray-600 rounded-lg shadow-lg w-[60%] p-4 my-0.5">
+              <div className="md:flex flex-col items-center justify-center bg-gray-700 hover:bg-gray-600 rounded-lg shadow-lg w-[60%] p-4 my-0.5">
                 <p className="text-white text-center">Typescript, React</p>
               </div>
-              <div className="flex flex-col items-center justify-center bg-gray-700 hover:bg-gray-600 rounded-lg shadow-lg w-[60%] p-4 my-0.5">
+              <div className="md:flex flex-col items-center justify-center bg-gray-700 hover:bg-gray-600 rounded-lg shadow-lg w-[60%] p-4 my-0.5">
                 <p className="text-white text-center">Java, Spring Boot</p>
               </div>
-              <div className="flex flex-col items-center justify-center bg-gray-700 hover:bg-gray-600 rounded-lg shadow-lg w-[60%] p-4 my-0.5">
+              <div className="md:flex flex-col items-center justify-center bg-gray-700 hover:bg-gray-600 rounded-lg shadow-lg w-[60%] p-4 my-0.5">
                 <p className="text-white text-center">SQL</p>
               </div>
-              <div className="flex flex-col items-center justify-center bg-gray-700 hover:bg-gray-600 rounded-lg shadow-lg w-[60%] p-4 my-0.5">
+              <div className="md:flex flex-col items-center justify-center bg-gray-700 hover:bg-gray-600 rounded-lg shadow-lg w-[60%] p-4 my-0.5">
                 <p className="text-white text-center">Python</p>
               </div>
             </div>
           </div>
         </div>
-        <div className="w-full md:w-[50%] flex flex-col py-6 bg-gray-800">
+        <div className="w-full md:w-[50%] md:flex flex-col py-6 bg-gray-800">
           <div className="pt-10 md:pt-0 pb-7 text-3xl ml-[35%] text-white">
             <span className="border-b-4 border-teal-400">About Me</span>
           </div>
           <div
-            className="flex flex-col items-center justify-center bg-gray-700 hover:bg-gray-600 rounded-lg shadow-lg w-full w-[85%] p-4 my-0.5 ml-[8%] text-white text-center"
+            className="md:flex flex-col items-center justify-center bg-gray-700 hover:bg-gray-600 rounded-lg shadow-lg w-full w-[85%] p-4 my-0.5 ml-[8%] text-white text-center"
            
           >
             <div className="">
@@ -76,7 +76,7 @@ export default function About() {
             drive business growth.</span> */}
           </div>
           <div
-            className="flex flex-col items-center justify-center bg-gray-700 hover:bg-gray-600 rounded-lg shadow-lg w-[85%] p-4 my-0.5 ml-[8%] text-white"
+            className="md:flex flex-col items-center justify-center bg-gray-700 hover:bg-gray-600 rounded-lg shadow-lg w-[85%] p-4 my-0.5 ml-[8%] text-white"
             style={{ textAlign: "center" }}
           >
             I hold a Master’s degree in Software Design with Cloud
@@ -85,7 +85,7 @@ export default function About() {
           </div>
 
           <div
-            className="flex flex-col items-center justify-center bg-gray-700 hover:bg-gray-600 rounded-lg shadow-lg w-[85%] p-4 my-0.5 ml-[8%] text-white"
+            className="md:flex flex-col items-center justify-center bg-gray-700 hover:bg-gray-600 rounded-lg shadow-lg w-[85%] p-4 my-0.5 ml-[8%] text-white"
             style={{ textAlign: "center" }}
           >center
             Outside of work, I enjoy playing team sports like cricket and
@@ -93,7 +93,7 @@ export default function About() {
             are in software development.
           </div>
           <div
-            className="flex flex-col items-center justify-center bg-gray-700 hover:bg-gray-600 rounded-lg shadow-lg w-[85%] p-4 my-0.5 ml-[8%] text-white"
+            className="md:flex flex-col items-center justify-center bg-gray-700 hover:bg-gray-600 rounded-lg shadow-lg w-[85%] p-4 my-0.5 ml-[8%] text-white"
             style={{ textAlign: "center" }}
           >
             I’m always looking to connect with like-minded professionals and

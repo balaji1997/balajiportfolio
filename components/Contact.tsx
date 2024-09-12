@@ -36,14 +36,14 @@ export default function Contact() {
   return (
     <div
       id="contactsection"
-      className="w-full pb-[2.5rem] px-[10rem] gap-10 md:gap-[2.5rem] flex flex-col justify-between items-center my-6"
+      className="w-full pb-[2.5rem] px-[10rem] gap-10 md:gap-[2.5rem] md:flex flex-col justify-between items-center my-6"
     >
-      <div className="w-full flex justify-center text-3xl p-4 rounded-md shadow my-12">
+      <div className="w-full md:flex justify-center text-3xl p-4 rounded-md shadow my-12">
         <span className="border-b-4 border-teal-400">Contact Me</span>
       </div>
 
-      <div className="w-full flex flex-col md:flex-row items-center justify-between gap-10">
-        <div className="w-full flex flex-col md:flex-row items-center justify-center gap-6 ml-40 ">
+      <div className="w-full md:flex flex-col md:flex-row items-center justify-between gap-10">
+        <div className="w-full md:flex flex-col md:flex-row items-center justify-center gap-6 ml-40 ">
           <div className="w-full md:w-[35%] bg-gray-800 p-6 rounded-xl shadow-lg">
           <form className="w-full my-10" onSubmit={handleSubmit}>
             <div className="mb-2">
@@ -123,7 +123,7 @@ export default function Contact() {
           </div>
         </div>
       </div>
-      <div className="flex justify-end ml-[87%] mt-[-8%]">
+      <div className="md:flex justify-end ml-[87%] mt-[-8%]">
         {/* LinkedIN Button */}
         <button
           type="button"

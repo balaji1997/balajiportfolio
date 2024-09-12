@@ -42,10 +42,10 @@ export default function Header() {
   }, []);
   return (
     <nav className="bg-gray-700 p-2 mt-0 fixed w-full z-10 h-20">
-      <div className="p-7 justify-center flex gap-7 font-xs font-normal">
+      <div className="p-7 justify-center md:flex gap-7 font-xs font-normal">
         <div className="hidden md:flex justify-between w-full ">
-          <div className="flex justify-center items-start text-white bg-gray-800 w-[150px] h-[35px] text-xl font-semibold border-solid border-teal-400 rounded-md px-4 py-1">
-            <a href="/" className="flex items-center">
+          <div className="md:flex justify-center items-start text-white bg-gray-800 w-[150px] h-[35px] text-xl font-semibold border-solid border-teal-400 rounded-md px-4 py-1">
+            <a href="/" className="md:flex items-center">
               <img
                 src="/assets/logo.jpg"
                 alt="Description of the image"
@@ -56,7 +56,7 @@ export default function Header() {
               Balaji
             </a>
           </div>
-          <div className="font-medium justify-center text-white flex gap-7">
+          <div className="font-medium justify-center text-white md:flex gap-7">
             <a
               href="/"
               className={`cursor-pointer px-3 hover:text-teal-400 ${
@@ -104,18 +104,18 @@ export default function Header() {
           </div>
         </div>
 
-        <div className="w-full justify-end md:hidden flex flex-col gap-2">
+        <div className="w-full justify-end md:hidden md:flex flex-col gap-2">
           <div
-            className="flex items-start justify-between p-2"
+            className="md:flex items-start justify-between p-2"
             onClick={() => setToggle(!toggle)}
           >
-            <div className="flex justify-center items-center bg-teal-400 w-[40px] h-[40px] text-xl font-semibold">
+            <div className="md:flex justify-center items-center bg-teal-400 w-[40px] h-[40px] text-xl font-semibold">
               <a href="/" className="cursor-pointer">
                 Balaji
               </a>
             </div>
             {toggle ? (
-              <div className="flex flex-col">
+              <div className="md:flex flex-col">
                 <a href="/" className="cursor-pointer px-3 hover:text-teal-400">
                   Home
                 </a>
