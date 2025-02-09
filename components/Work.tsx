@@ -2,35 +2,36 @@ export default function Work() {
   return (
     <div
       id="worksection"
-      className="w-full pb-[-2.5rem] px-[10rem] mt-[-10rem] gap-10 md:gap-[2.5rem] md:flex flex-col justify-between items-center"
+      className="w-full pb-[-2.5rem] px-[10rem] gap-10 md:gap-[2.5rem] md:flex flex-col justify-between items-center"
     >
       <div className="w-full md:flex justify-center text-3xl p-4 rounded-md shadow my-10">
         <span className="border-b-4 border-teal-400">Work</span>
       </div>
       <div className="grid md:grid-cols-2 gap-4 ml-[17.5%]">
-        <div className="md:flex flex-col space-y-12">
+        <div className="flex flex-col space-y-12">
           {/* Flip card for Project-1 Insurance domain*/}
-          <div className="md:flex ml-[-40%] space-x-1">
+          <div className="flex ml-[-60%] space-x-1 justify-center">
             <div className="group h-76 w-60 [perspective:1000px]">
               <div className="relative h-full w-full rounded-xl shadow-xl transition-all duration-500 [transform-style:preserve-3d] group-hover:[transform:rotateY(180deg)]">
                 {/* Front Side */}
 
-                <div className="md:flex justify-center h-full rounded-xl object-cover shadow-xl shadow-black/40 bg-gray-800 text-center text-white">
+                <div className="flex justify-center h-full rounded-xl object-cover shadow-xl shadow-black/40 bg-gray-800 text-center text-white">
                   <img
                     className="h-full w-full rounded-xl object-cover shadow-xl shadow-black/40"
                     src="/assets/Insurance.jpg"
-                    alt="Vehicle Tracking System"
+                    alt="Insurance"
                   />
                 </div>
 
                 {/* Back Side */}
                 <div className="absolute inset-0 h-full w-full rounded-xl bg-black/80 px-12 text-center text-slate-200 [transform:rotateY(180deg)] [backface-visibility:hidden]">
-                  <div className="md:flex min-h-full flex-col items-center justify-center">
+                  <div className="flex min-h-full flex-col items-center justify-center">
                     <p className="text-2xl font-bold text-teal-400">
                       Tech Stack
                     </p>
                     <p className="text-base text-white mt-2">
-                    Typescript, React, HTML, Bootstrap CSS, Git
+                      React, Typescript, Bootstrap, Java, Spring Boot, Docker,
+                      Kubernetes, Bash Scripting, Git, RESTful APIs
                     </p>
                     {/* <button className="mt-2 rounded-md bg-neutral-800 py-1 px-2 text-sm hover:bg-neutral-900">
                       Read More
@@ -56,15 +57,15 @@ export default function Work() {
                 <div className="absolute inset-0 h-full w-full rounded-xl bg-black/80 px-12 text-center text-slate-200 [transform:rotateY(180deg)] [backface-visibility:hidden]">
                   <div className="md:flex min-h-full flex-col items-center justify-center">
                     <p className="text-lg font-bold text-teal-400">
-                    As an Associate System Engineer,
+                      As an Associate System Engineer,
                     </p>
                     <p className="text-base">
-                      I crafted and maintained
-                      web applications using HTML, CSS, TypeScript, and
-                      React.js. I integrated RESTful APIs, ensured cross-browser
-                      compatibility, and managed version control with Git.
-                      Additionally, I tested and debugged front-end code and
-                      contributed to team documentation.
+                      I crafted and maintained web application using
+                      TypeScript, and React. Developed
+                      RESTful web services using Java, Spring Boot and integrated
+                      them to ensure cross-browser compatibility. Additionally, I tested
+                      and debugged the application and contributed to team
+                      documentation.
                     </p>
                   </div>
                 </div>
@@ -72,7 +73,7 @@ export default function Work() {
             </div>
           </div>
           {/* Flip card for Vehicle tracking system */}
-          <div className="md:flex ml-[-40%] space-x-1">
+          <div className="flex ml-[-60%] space-x-1 justify-center">
             <div className="group h-76 w-60 [perspective:1000px]">
               <div className="relative h-full w-full rounded-xl shadow-xl transition-all duration-500 [transform-style:preserve-3d] group-hover:[transform:rotateY(180deg)]">
                 {/* Front Side */}
@@ -138,8 +139,8 @@ export default function Work() {
           </div>
         </div>
         {/* Flip card for Project-2 */}
-        <div className="md:flex flex-col space-y-12 ml-20">
-          <div className="md:flex ml-[-40%] space-x-1">
+        <div className="flex flex-col space-y-12 ml-20">
+          <div className="flex ml-[-40%] space-x-1 justify-center">
             <div className="group h-76 w-60 [perspective:1000px]">
               <div className="relative h-full w-full rounded-xl shadow-xl transition-all duration-500 [transform-style:preserve-3d] group-hover:[transform:rotateY(180deg)]">
                 {/* Front Side */}
@@ -148,7 +149,7 @@ export default function Work() {
                   <img
                     className="h-full w-full rounded-xl object-cover shadow-xl shadow-black/40"
                     src="/assets/Telecom.jpg"
-                    alt="Vehicle Tracking System"
+                    alt="Telecom"
                   />
                 </div>
 
@@ -201,7 +202,8 @@ export default function Work() {
               </div>
             </div>
           </div>
-          <div className="md:flex ml-[-40%] space-x-1">
+          {/* Flip card for Project-2 */}
+          <div className="flex ml-[-40%] space-x-1">
             <div className="group h-76 w-60 [perspective:1000px]">
               <div className="relative h-full w-full rounded-xl shadow-xl transition-all duration-500 [transform-style:preserve-3d] group-hover:[transform:rotateY(180deg)]">
                 {/* Front Side */}
@@ -210,7 +212,7 @@ export default function Work() {
                   <img
                     className="h-full w-full rounded-xl object-cover shadow-xl shadow-black/40"
                     src="/assets/Mold.jpg"
-                    alt="Vehicle Tracking System"
+                    alt="Mold"
                   />
                 </div>
 

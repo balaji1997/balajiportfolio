@@ -42,10 +42,10 @@ export default function Header() {
   }, []);
   return (
     <nav className="bg-gray-700 p-2 mt-0 fixed w-full z-10 h-20">
-      <div className="p-7 justify-center md:flex gap-7 font-xs font-normal">
-        <div className="hidden md:flex justify-between w-full ">
-          <div className="md:flex justify-center items-start text-white bg-gray-800 w-[150px] h-[35px] text-xl font-semibold border-solid border-teal-400 rounded-md px-4 py-1">
-            <a href="/" className="md:flex items-center">
+      <div className="p-7 justify-center flex gap-7 font-xs font-normal">
+        <div className="flex justify-between w-full ">
+          <div className="flex justify-center items-start text-white bg-gray-800 w-[150px] h-[35px] text-xl font-semibold border-solid border-teal-400 rounded-md px-4 py-1">
+            <a href="/" className="flex items-center">
               <img
                 src="/assets/logo.jpg"
                 alt="Description of the image"
@@ -56,7 +56,7 @@ export default function Header() {
               Balaji
             </a>
           </div>
-          <div className="font-medium justify-center text-white md:flex gap-7">
+          <div className="font-medium justify-center text-white flex gap-7">
             <a
               href="/"
               className={`cursor-pointer px-3 hover:text-teal-400 ${
@@ -89,7 +89,7 @@ export default function Header() {
             >
               Contact
             </a>
-            <a href="/assets/Balaji_CVF.pdf" download="Balaji_Balasubramaniam_CV">
+            <a href="/assets/Balaji_FullStack_CV.pdf" download="Balaji_Balasubramaniam_CV">
             <button className="border-2 rounded-md border-gray-500 text-white text-center font-medium font-bold inline-flex items-center py-1 px-3 hover:bg-gray-600 mt-[-.8rem]">
               <svg
                 className="fill-current w-4 h-3 mr-2"
@@ -104,18 +104,18 @@ export default function Header() {
           </div>
         </div>
 
-        <div className="w-full justify-end md:hidden md:flex flex-col gap-2">
+        <div className="w-full justify-end md:hidden flex flex-col gap-2">
           <div
-            className="md:flex items-start justify-between p-2"
+            className="flex items-start justify-between p-2"
             onClick={() => setToggle(!toggle)}
           >
-            <div className="md:flex justify-center items-center bg-teal-400 w-[40px] h-[40px] text-xl font-semibold">
+            <div className="flex justify-center items-center bg-teal-400 w-[40px] h-[40px] text-xl font-semibold">
               <a href="/" className="cursor-pointer">
                 Balaji
               </a>
             </div>
             {toggle ? (
-              <div className="md:flex flex-col">
+              <div className="flex flex-col">
                 <a href="/" className="cursor-pointer px-3 hover:text-teal-400">
                   Home
                 </a>

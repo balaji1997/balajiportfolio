@@ -66,7 +66,7 @@ export default function About() {
               I'm a <span className="text-teal-400">Software Engineer</span>{" "}
               <span>
                 {" "}
-                with over three years of experience at Tata Consultancy Services in India, specializing in developing full-stack applications that drive business growth.
+                with overall four years of experience at MNC, specializing in developing full-stack applications that drive business growth.
               </span>
             </div>
 
@@ -87,7 +87,7 @@ export default function About() {
           <div
             className="md:flex flex-col items-center justify-center bg-gray-700 hover:bg-gray-600 rounded-lg shadow-lg w-[85%] p-4 my-0.5 ml-[8%] text-white"
             style={{ textAlign: "center" }}
-          >center
+          >
             Outside of work, I enjoy playing team sports like cricket and
             badminton, where teamwork and strategy are just as important as they
             are in software development.
