@@ -6,7 +6,7 @@ export default function InfoTile() {
     >
       <div className="flex justify-center items-center w-full md:w-1/2 p-20">
         <img
-          src="https://media.licdn.com/dms/image/v2/D4E35AQHC-FZ15VNGmA/profile-framedphoto-shrink_400_400/profile-framedphoto-shrink_400_400/0/1738221785361?e=1740592800&v=beta&t=CUk5oFaMY6Wgs5gm2mkX9fRAS1JYB8sQRNzF9gi8rkE"
+          src="/assets/Profile.jpg"
           className="rounded-full object-cover"
         />
       </div>

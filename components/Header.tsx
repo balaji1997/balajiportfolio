@@ -89,7 +89,7 @@ export default function Header() {
             >
               Contact
             </a>
-            <a href="/assets/Balaji_FullStack_CV.pdf" download="Balaji_Balasubramaniam_CV">
+            <a href="/assets/Balaji_B-FullStack.pdf" download="Balaji_Balasubramaniam_CV">
             <button className="border-2 rounded-md border-gray-500 text-white text-center font-medium font-bold inline-flex items-center py-1 px-3 hover:bg-gray-600 mt-[-.8rem]">
               <svg
                 className="fill-current w-4 h-3 mr-2"

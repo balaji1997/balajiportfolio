@@ -18,7 +18,7 @@ export default function Work() {
                 <div className="flex justify-center h-full rounded-xl object-cover shadow-xl shadow-black/40 bg-gray-800 text-center text-white">
                   <img
                     className="h-full w-full rounded-xl object-cover shadow-xl shadow-black/40"
-                    src="/assets/Insurance.jpg"
+                    src="/assets/Duith-CW.jpg"
                     alt="Insurance"
                   />
                 </div>
@@ -48,7 +48,7 @@ export default function Work() {
                 <div className="absolute inset-0">
                   <div className="md:flex flex-col justify-center h-full rounded-xl object-cover shadow-xl shadow-black/40 bg-gray-800 text-center text-white">
                     <h1 className="text-3xl font-bold bg-teal-800">
-                      Project-1: Insurance Domain
+                      Chirping Waves: Duith
                     </h1>
                   </div>
                 </div>
@@ -57,15 +57,14 @@ export default function Work() {
                 <div className="absolute inset-0 h-full w-full rounded-xl bg-black/80 px-12 text-center text-slate-200 [transform:rotateY(180deg)] [backface-visibility:hidden]">
                   <div className="md:flex min-h-full flex-col items-center justify-center">
                     <p className="text-lg font-bold text-teal-400">
-                      As an Associate System Engineer,
+                      As a Full Stack Developer,
                     </p>
                     <p className="text-base">
-                      I crafted and maintained web application using
-                      TypeScript, and React. Developed
-                      RESTful web services using Java, Spring Boot and integrated
-                      them to ensure cross-browser compatibility. Additionally, I tested
-                      and debugged the application and contributed to team
-                      documentation.
+                      Collaborated with product owners to gather requirements
+                      and implement features based on Figma designs. Developed
+                      and optimized user-friendly front-end features using
+                      React, TypeScript, Bootstrap, and CSS, ensuring high
+                      performance and quality.
                     </p>
                   </div>
                 </div>
@@ -81,8 +80,8 @@ export default function Work() {
                 <div className="md:flex justify-center h-full rounded-xl object-cover shadow-xl shadow-black/40 bg-gray-800 text-center text-white">
                   <img
                     className="h-full w-full rounded-xl object-cover shadow-xl shadow-black/40"
-                    src="/assets/Vehicle_Tracking_System.jpg"
-                    alt="Vehicle Tracking System"
+                    src="/assets/insurance.jpg"
+                    alt="insurance"
                   />
                 </div>
 
@@ -93,7 +92,8 @@ export default function Work() {
                       Tech Stack
                     </p>
                     <p className="text-base text-white mt-2">
-                      PIC16F1824 Microcontroller, GPS, GSM
+                      React, Typescript, Bootstrap, Java, Spring Boot, Docker,
+                      Kubernetes, Bash Scripting, Git, RESTful APIs
                     </p>
                     {/* <button className="mt-2 rounded-md bg-neutral-800 py-1 px-2 text-sm hover:bg-neutral-900">
                       Read More
@@ -110,7 +110,7 @@ export default function Work() {
                 <div className="absolute inset-0">
                   <div className="md:flex flex-col justify-center h-full rounded-xl object-cover shadow-xl shadow-black/40 bg-gray-800 text-center text-white">
                     <h1 className="text-3xl font-bold bg-teal-800">
-                      Advanced Vehicle Tracking System
+                      TCS Project-1: Insurance Domain
                     </h1>
                   </div>
                 </div>
@@ -119,15 +119,14 @@ export default function Work() {
                 <div className="absolute inset-0 h-full w-full rounded-xl bg-black/80 px-12 text-center text-slate-200 [transform:rotateY(180deg)] [backface-visibility:hidden]">
                   <div className="md:flex min-h-full flex-col items-center justify-center">
                     <p className="text-lg font-bold text-teal-400">
-                      An advanced vehicle tracking system
+                      As an Associate System Engineer,
                     </p>
                     <p className="text-base text-white">
-                      enhances vehicle security using GPS and GSM technologies
-                      controlled by a microcontroller. It gathers GPS data and
-                      sends coordinates to a predefined mobile number via GSM
-                      upon request. With 10-meter accuracy, it enables precise
-                      tracking on Google Maps, improving safety for personal and
-                      business use.
+                      I crafted and maintained web application using TypeScript,
+                      and React. Developed RESTful web services using Java,
+                      Spring Boot and integrated them to ensure cross-browser
+                      compatibility. Additionally, I tested and debugged the
+                      application and contributed to team documentation.
                     </p>
                     {/* <button className="mt-2 rounded-md bg-neutral-800 py-1 px-2 text-sm hover:bg-neutral-900">
                       Read More
@@ -178,7 +177,7 @@ export default function Work() {
                 <div className="absolute inset-0">
                   <div className="md:flex flex-col justify-center h-full rounded-xl object-cover shadow-xl shadow-black/40 bg-gray-800 text-center text-white">
                     <h1 className="text-3xl font-bold bg-teal-800">
-                      Project-2: Telecom Domain
+                      TCS Project-2: Telecom Domain
                     </h1>
                   </div>
                 </div>
@@ -262,6 +261,68 @@ export default function Work() {
                     </p>
                   </div>
                 </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="flex ml-[-2%] space-x-1 justify-center">
+        <div className="group h-76 w-60 [perspective:1000px]">
+          <div className="relative h-full w-full rounded-xl shadow-xl transition-all duration-500 [transform-style:preserve-3d] group-hover:[transform:rotateY(180deg)]">
+            {/* Front Side */}
+
+            <div className="md:flex justify-center h-full rounded-xl object-cover shadow-xl shadow-black/40 bg-gray-800 text-center text-white">
+              <img
+                className="h-full w-full rounded-xl object-cover shadow-xl shadow-black/40"
+                src="/assets/Vehicle_Tracking_System.jpg"
+                alt="Vehicle Tracking System"
+              />
+            </div>
+
+            {/* Back Side */}
+            <div className="absolute inset-0 h-full w-full rounded-xl bg-black/80 px-12 text-center text-slate-200 [transform:rotateY(180deg)] [backface-visibility:hidden]">
+              <div className="md:flex min-h-full flex-col items-center justify-center">
+                <p className="text-2xl font-bold text-teal-400">Tech Stack</p>
+                <p className="text-base text-white mt-2">
+                  PIC16F1824 Microcontroller, GPS, GSM
+                </p>
+                {/* <button className="mt-2 rounded-md bg-neutral-800 py-1 px-2 text-sm hover:bg-neutral-900">
+                      Read More
+                    </button> */}
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* Flipping Card on the right */}
+        <div className="group h-96 w-80 [perspective:1000px]">
+          <div className="relative h-full w-full rounded-xl shadow-xl transition-all duration-500 [transform-style:preserve-3d] group-hover:[transform:rotateY(180deg)]">
+            {/* Front Side */}
+            <div className="absolute inset-0">
+              <div className="md:flex flex-col justify-center h-full rounded-xl object-cover shadow-xl shadow-black/40 bg-gray-800 text-center text-white">
+                <h1 className="text-3xl font-bold bg-teal-800">
+                  Advanced Vehicle Tracking System
+                </h1>
+              </div>
+            </div>
+
+            {/* Back Side */}
+            <div className="absolute inset-0 h-full w-full rounded-xl bg-black/80 px-12 text-center text-slate-200 [transform:rotateY(180deg)] [backface-visibility:hidden]">
+              <div className="md:flex min-h-full flex-col items-center justify-center">
+                <p className="text-lg font-bold text-teal-400">
+                  An advanced vehicle tracking system
+                </p>
+                <p className="text-base text-white">
+                  enhances vehicle security using GPS and GSM technologies
+                  controlled by a microcontroller. It gathers GPS data and sends
+                  coordinates to a predefined mobile number via GSM upon
+                  request. With 10-meter accuracy, it enables precise tracking
+                  on Google Maps, improving safety for personal and business
+                  use.
+                </p>
+                {/* <button className="mt-2 rounded-md bg-neutral-800 py-1 px-2 text-sm hover:bg-neutral-900">
+                      Read More
+                    </button> */}
               </div>
             </div>
           </div>
