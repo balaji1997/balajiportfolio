@@ -31,7 +31,7 @@ export default function Work() {
                     </p>
                     <p className="text-base text-white mt-2">
                       React, Typescript, Bootstrap, Java, Spring Boot, Docker,
-                      Kubernetes, Bash Scripting, Git, RESTful APIs
+                      Kubernetes, Bash Scripting, Git, RESTful APIs, AWS
                     </p>
                     {/* <button className="mt-2 rounded-md bg-neutral-800 py-1 px-2 text-sm hover:bg-neutral-900">
                       Read More
@@ -93,7 +93,7 @@ export default function Work() {
                     </p>
                     <p className="text-base text-white mt-2">
                       React, Typescript, Bootstrap, Java, Spring Boot, Docker,
-                      Kubernetes, Bash Scripting, Git, RESTful APIs
+                      Kubernetes, Bash Scripting, Git, RESTful APIs, AWS
                     </p>
                     {/* <button className="mt-2 rounded-md bg-neutral-800 py-1 px-2 text-sm hover:bg-neutral-900">
                       Read More
@@ -160,7 +160,7 @@ export default function Work() {
                     </p>
                     <p className="text-base text-white mt-2">
                       React.ts, Bootstrap, Java, Spring Boot, Docker,
-                      Kubernetes, Bash Scripting, Git, RESTful APIs
+                      Kubernetes, Bash Scripting, Git, RESTful APIs, AWS
                     </p>
                     {/* <button className="mt-2 rounded-md bg-neutral-800 py-1 px-2 text-sm hover:bg-neutral-900">
                       Read More

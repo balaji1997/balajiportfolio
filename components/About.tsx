@@ -18,16 +18,16 @@ export default function About() {
           <div className="grid md:grid-cols-2 gap-4">
             <div className="md:flex flex-col space-y-2">
               <div className="md:flex flex-col items-center justify-center bg-gray-700 hover:bg-gray-600 rounded-lg shadow-lg w-[60%] p-4 my-0.5">
-                <p className="text-white text-center">Docker, K8S</p>
+                <p className="text-white text-center">Java, Spring Boot</p>
+              </div>
+              <div className="md:flex flex-col items-center justify-center bg-gray-700 hover:bg-gray-600 rounded-lg shadow-lg w-[60%] p-4 my-0.5">
+                <p className="text-white text-center">Typescript, React</p>
               </div>
               <div className="md:flex flex-col items-center justify-center bg-gray-700 hover:bg-gray-600 rounded-lg shadow-lg w-[60%] p-4 my-0.5">
                 <p className="text-white text-center">Jenkins, Ansible</p>
               </div>
               <div className="md:flex flex-col items-center justify-center bg-gray-700 hover:bg-gray-600 rounded-lg shadow-lg w-[60%] p-4 my-0.5">
-                <p className="text-white text-center">Bash, Linux</p>
-              </div>
-              <div className="md:flex flex-col items-center justify-center bg-gray-700 hover:bg-gray-600 rounded-lg shadow-lg w-[60%] p-4 my-0.5">
-                <p className="text-white text-center">AWS</p>
+                <p className="text-white text-center">Docker, K8s, AWS</p>
               </div>
               <div className="md:flex flex-col items-center justify-center bg-gray-700 hover:bg-gray-600 rounded-lg shadow-lg w-[60%] p-4 my-0.5">
                 <p className="text-white text-center">
@@ -40,10 +40,10 @@ export default function About() {
                 <p className="text-white text-center">SonarQube</p>
               </div>
               <div className="md:flex flex-col items-center justify-center bg-gray-700 hover:bg-gray-600 rounded-lg shadow-lg w-[60%] p-4 my-0.5">
-                <p className="text-white text-center">Typescript, React</p>
+                <p className="text-white text-center">RDBMS, NoSQL DB</p>
               </div>
               <div className="md:flex flex-col items-center justify-center bg-gray-700 hover:bg-gray-600 rounded-lg shadow-lg w-[60%] p-4 my-0.5">
-                <p className="text-white text-center">Java, Spring Boot</p>
+                <p className="text-white text-center">Bash, Linux</p>
               </div>
               <div className="md:flex flex-col items-center justify-center bg-gray-700 hover:bg-gray-600 rounded-lg shadow-lg w-[60%] p-4 my-0.5">
                 <p className="text-white text-center">SQL</p>
