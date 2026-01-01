@@ -36,10 +36,12 @@ export default function Contact() {
   return (
     <div
       id="contactsection"
-      className="w-full pb-[2.5rem] px-[10rem] gap-10 md:gap-[2.5rem] md:flex flex-col justify-between items-center my-6"
+      className="px-6 md:px-32 py-16 w-full md:flex flex-col bg-gray-300
+"
     >
-      <div className="w-full md:flex justify-center text-3xl p-4 rounded-md shadow my-12">
-        <span className="border-b-4 border-teal-400">Contact Me</span>
+      <div className="w-full flex flex-col items-center border-3 text-3xl p-4 rounded-md shadow my-10 bg-gray-500">
+        <div className="text-3xl font-semibold">Contact Me</div>
+        <div className="border-b-4 border-teal-800 w-10"></div>
       </div>
 
       <div className="w-full md:flex flex-col md:flex-row items-center justify-between gap-10">

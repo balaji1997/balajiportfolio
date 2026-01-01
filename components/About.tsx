@@ -4,10 +4,11 @@ export default function About() {
   return (
     <div
       id="aboutsection"
-      className="md:mb-[10rem] px-10 md:px-[10rem] pb-10 w-full md:flex flex-col justify-between items-start"
+      className="px-6 md:px-32 py-16 w-full md:flex flex-col bg-gray-300"
     >
-      <div className="w-full md:flex justify-center border-3 text-3xl p-4 rounded-md shadow my-10">
-        <span className="border-b-4 border-teal-400">About</span>
+      <div className="w-full flex flex-col items-center border-3 text-3xl p-4 rounded-md shadow my-10 bg-gray-500">
+        <div className="text-3xl font-semibold">About</div>
+        <div className="border-b-4 border-teal-800 w-10"></div>
       </div>
 
       <div className="md:flex items-start">
@@ -58,15 +59,13 @@ export default function About() {
           <div className="pt-10 md:pt-0 pb-7 text-3xl ml-[35%] text-white">
             <span className="border-b-4 border-teal-400">About Me</span>
           </div>
-          <div
-            className="md:flex flex-col items-center justify-center bg-gray-700 hover:bg-gray-600 rounded-lg shadow-lg w-full w-[85%] p-4 my-0.5 ml-[8%] text-white text-center"
-           
-          >
+          <div className="md:flex flex-col items-center justify-center bg-gray-700 hover:bg-gray-600 rounded-lg shadow-lg w-full w-[85%] p-4 my-0.5 ml-[8%] text-white text-center">
             <div className="">
               I'm a <span className="text-teal-400">Software Engineer</span>{" "}
               <span>
                 {" "}
-                with overall four years of experience at MNC, specializing in developing full-stack applications that drive business growth.
+                with overall four years of experience at MNC, specializing in
+                developing full-stack applications that drive business growth.
               </span>
             </div>
 
@@ -79,9 +78,9 @@ export default function About() {
             className="md:flex flex-col items-center justify-center bg-gray-700 hover:bg-gray-600 rounded-lg shadow-lg w-[85%] p-4 my-0.5 ml-[8%] text-white"
             style={{ textAlign: "center" }}
           >
-            I hold a Master’s degree in Software Design with Cloud
-            Native Computing, equipping me with the knowledge to build
-            scalable, efficient, and secure applications.
+            I hold a Master’s degree in Software Design with Cloud Native
+            Computing, equipping me with the knowledge to build scalable,
+            efficient, and secure applications.
           </div>
 
           <div

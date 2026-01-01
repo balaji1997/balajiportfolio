@@ -49,7 +49,7 @@ export default function Header() {
               <img
                 src="/assets/logo.jpg"
                 alt="Description of the image"
-                className="h-10 w-auto relative top-[-10px]"
+                className="h-11 w-auto relative top-[-10px]"
               />
             </a>
             <a href="/" className=" ml-4 cursor-pointer">
